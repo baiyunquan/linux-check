@@ -1307,6 +1307,8 @@ patternProperties:
     description: Open Sensor Fusion
   "^openwrt,.*":
     description: OpenWrt
+  "^oppo,.*":
+    description: Guangdong OPPO Mobile Telecommunications Corp., Ltd.
   "^option,.*":
     description: Option NV
   "^optologic,.*":
